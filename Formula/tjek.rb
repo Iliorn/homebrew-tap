@@ -2,7 +2,7 @@ class Tjek < Formula
   desc "Keyboard-driven terminal task manager that tells you what to do next"
   homepage "https://github.com/Iliorn/tjek"
   url "https://github.com/Iliorn/tjek/archive/refs/tags/v1.70.0.tar.gz"
-  sha256 "1fb88a4be9e2b15768da02106bd98d3e9e4d1501277335f79447f47bf20b42a6"
+  sha256 "0f52619d428f311a6ffcf77e977b44499b33d47294c3e597e9d85a89dea685c2"
   license "MIT"
   head "https://github.com/Iliorn/tjek.git", branch: "main"
 
